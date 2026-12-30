@@ -1,6 +1,6 @@
 {
-  "cleanUrls": true,
   "rewrites": [
+    { "source": "/blog", "destination": "/blog.html" },
     { "source": "/home", "destination": "/" },
     { "source": "/hizmetler", "destination": "/" },
     { "source": "/sektorler", "destination": "/" },
